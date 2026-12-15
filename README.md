@@ -68,6 +68,5 @@ Six source tables feed the model: Athlete Bio, Athlete Event Results, Games Meda
 Provided in the "dataset" folder. Used for educational and portfolio purposes.
 
 ## Author
-[Nihal Godse] | [www.linkedin.com/in/nihal-insights
-
-] | [nihalgodse04@gmail.com]
+Nihal Santosh Godse 
+[www.linkedin.com/in/nihal-insights] | [nihalgodse04@gmail.com]
