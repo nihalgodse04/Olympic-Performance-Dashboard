@@ -65,7 +65,9 @@ Six source tables feed the model: Athlete Bio, Athlete Event Results, Games Meda
 3. Use the page navigation buttons to move between pages.
 
 ## Data source
-[Dataset name and link]. Used for educational and portfolio purposes.
+Provided in the "dataset" folder. Used for educational and portfolio purposes.
 
 ## Author
-[Your name] | [LinkedIn URL] | [Email]
+[Nihal Godse] | [www.linkedin.com/in/nihal-insights
+
+] | [nihalgodse04@gmail.com]
